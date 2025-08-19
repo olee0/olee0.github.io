@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Olivia Lee – Portfolio</title>
+  <meta name="description" content="Short tagline about what you do." />
+
+  <!-- Social share preview (optional; replace with your own image later) -->
+  <meta property="og:title" content="YOUR NAME – Portfolio" />
+  <meta property="og:description" content="Short tagline about what you do." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://via.placeholder.com/1200x630.png?text=YOUR+NAME" />
+
+  <link rel="icon" href="data:," />
+  <style>
+    :root { --maxw: 1050px; --b: #111; --muted:#555; --bg:#fff; --card:#fafafa; }
+    * { box-sizing: border-box; }
+    html, body { margin:0; padding:0; color:var(--b); background:var(--bg); font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height:1.6; }
+    a { color:inherit; }
+    .wrap { max-width:var(--maxw); margin:0 auto; padding: 1.25rem; }
+    header { padding: 4rem 1.25rem 2rem; text-align:center; }
+    header h1 { font-size: clamp(2rem, 5vw, 3rem); margin:0 0 .25rem; }
+    header p { margin:.25rem 0; color:var(--muted); }
+    .btns { display:flex; gap:.6rem; justify-content:center; flex-wrap:wrap; margin-top:1rem; }
+    .btn { display:inline-block; padding:.7rem 1rem; border-radius:.75rem; border:1px solid #ddd; text-decoration:none; background:#fff; }
+    section { margin: 2.5rem 0; }
+    h2 { font-size:1.3rem; margin:0 0 .75rem; }
+    .grid { display:grid; gap:1rem; grid-template-columns: repeat(auto-fit, minmax(260px,1fr)); }
+    .card { background:var(--card); border:1px solid #eee; border-radius:1rem; padding:1rem; }
+    .card h3 { margin:.2rem 0 .3rem; font-size:1.1rem; }
+    .stack { color:var(--muted); font-size:.95rem; margin:.2rem 0 .6rem; }
+    footer { border-top:1px solid #eee; text-align:center; padding:2rem 1rem; color:var(--muted); }
+    img { max-width:100%; height:auto; border-radius:.5rem; }
+    .sr-only { position:absolute; left:-9999px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Olivia Lee</h1>
+      <p>Computer Engineering @ UIUC • Embedded & Digital Design</p>
+      <div class="btns" aria-label="quick links">
+        <a class="btn" href="mailto:you@example.com">Email</a>
+        <a class="btn" href="resume.pdf">Resume</a>
+        <a class="btn" href="https://github.com/YOURHANDLE" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/YOUR-LINKEDIN" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section aria-labelledby="projects">
+      <h2 id="projects">Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="https://via.placeholder.com/800x450.png?text=Screenshot" alt="Screenshot of NAS Mainboard project" />
+          <h3>NAS Mainboard</h3>
+          <p class="stack">KiCad • STM32 • High-speed routing</p>
+          <p>Custom PCB for a NAS. Practiced controlled impedance routing and power distribution. Wrote firmware to manage sensors and fan curves.</p>
+          <p><a href="#" target="_blank" rel="noopener">Code/Details →</a></p>
+        </article>
+
+        <article class="card">
+          <img src="https://via.placeholder.com/800x450.png?text=Screenshot" alt="Screenshot of Sound-Detecting Car project" />
+          <h3>Sound-Detecting Car</h3>
+          <p class="stack">MCU • Analog Front End • C</p>
+          <p>ECE110 project: detected clap patterns to control a small rover. Designed simple RC filter and wrote embedded code for signal thresholds.</p>
+          <p><a href="#" target="_blank" rel="noopener">Code/Details →</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="about">
+      <h2 id="about">About</h2>
+      <p>Aspiring Computer Engineering student with high interests in hardware engineering</p>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="y"></span> Olivia Lee
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
